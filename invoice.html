@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice - Nailed and Laid</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Nailed and Laid Logo" width="120">
+    <h1>Nailed and Laid</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="booking.html">Book</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+
+<main>
+    <section class="invoice-container">
+        <h2>Invoice</h2>
+
+        <div class="invoice-details">
+            <p><strong>Invoice Date:</strong> <span id="invoice-date">--</span></p>
+            <p><strong>Customer Name:</strong> <span id="invoice-name">--</span></p>
+            <p><strong>Email:</strong> <span id="invoice-email">--</span></p>
+            <p><strong>Shipping Address:</strong> <span id="invoice-address">--</span></p>
+        </div>
+
+        <hr>
+
+        <div id="invoice-items">
+            <p>Your purchased items will appear here.</p>
+        </div>
+
+        <hr>
+
+        <div class="invoice-summary">
+            <p><strong>Subtotal:</strong> <span id="invoice-subtotal">$0.00</span></p>
+            <p><strong>Discount:</strong> <span id="invoice-discount">$0.00</span></p>
+            <p><strong>Tax:</strong> <span id="invoice-tax">$0.00</span></p>
+            <p><strong>Shipping:</strong> <span id="invoice-shipping">$0.00</span></p>
+            <h3><strong>Total:</strong> <span id="invoice-total">$0.00</span></h3>
+        </div>
+
+        <button type="button" onclick="window.print()">Print Invoice</button>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Nailed and Laid. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

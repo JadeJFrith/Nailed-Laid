@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Nailed and Laid</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Nailed and Laid Logo" width="120">
+    <h1>Nailed and Laid</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="booking.html">Book</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Book an Appointment</h2>
+
+    <section class="booking-container">
+        <form id="booking-form">
+            <h3>Your Details</h3>
+
+            <label for="booking-name">Full Name:</label>
+            <input type="text" id="booking-name" name="booking-name" required>
+
+            <label for="booking-email">Email:</label>
+            <input type="email" id="booking-email" name="booking-email" required>
+
+            <label for="booking-phone">Phone Number:</label>
+            <input type="tel" id="booking-phone" name="booking-phone" required>
+
+            <hr>
+
+            <h3>Hair Services</h3>
+
+            <label for="hair-service">Select Hair Service:</label>
+            <select id="hair-service" name="hair-service">
+                <option>None</option>
+                <option>Wig Installation</option>
+                <option>Wig Customization</option>
+                <option>Frontal Install</option>
+                <option>Closure Install</option>
+            </select>
+
+            <hr>
+
+            <h3>Nail Services</h3>
+
+            <label for="nail-service">Select Nail Service:</label>
+            <select id="nail-service" name="nail-service">
+                <option>None</option>
+                <option>Press-On Nail Application</option>
+                <option>Gel Nails</option>
+                <option>Acrylic Nails</option>
+                <option>Simple Nail Design</option>
+            </select>
+
+            <hr>
+
+            <h3>Appointment Details</h3>
+
+            <label for="appointment-date">Select Date:</label>
+            <input type="date" id="appointment-date" name="appointment-date" required>
+
+            <label for="appointment-time">Select Time:</label>
+            <input type="time" id="appointment-time" name="appointment-time" required>
+
+            <hr>
+
+            <h3>Additional Notes</h3>
+            <label for="booking-notes">Special Requests:</label>
+            <textarea id="booking-notes" name="booking-notes" placeholder="Any special requests?"></textarea>
+
+            <button type="submit" class="book-btn">Book Appointment</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Nailed and Laid. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

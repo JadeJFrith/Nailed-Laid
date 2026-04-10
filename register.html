@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Nailed and Laid</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Nailed and Laid Logo" width="120">
+    <h1>Nailed and Laid</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="booking.html">Book</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+
+<main>
+    <section class="auth-container">
+        <h2>Create Account</h2>
+
+        <form id="register-form">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="register-email">Email:</label>
+            <input type="email" id="register-email" name="register-email" placeholder="Enter your email" required>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Create a username" required>
+
+            <label for="register-password">Password:</label>
+            <input type="password" id="register-password" name="register-password" placeholder="Create a password" required>
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm password" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p>Already have an account?</p>
+        <a href="login.html">Login here</a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Nailed and Laid. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
